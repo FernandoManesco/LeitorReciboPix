@@ -1,0 +1,6 @@
+streamlit>=1.40
+openai>=1.0
+pytesseract>=0.3.10
+pillow>=10.0
+# Opcional (motor Surya; precisa do backend llama.cpp/vllm):
+# surya-ocr
